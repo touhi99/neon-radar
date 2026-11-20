@@ -1,0 +1,151 @@
+@import "tailwindcss";
+@import "@fontsource/barlow-condensed/500.css";
+@import "@fontsource/barlow-condensed/600.css";
+@import "@fontsource/barlow-condensed/700.css";
+@import "@fontsource/barlow-condensed/800-italic.css";
+@import "@fontsource/barlow/400.css";
+@import "@fontsource/barlow/500.css";
+
+:root {
+  --hud: rgb(6 7 12 / 0.93);
+  --hud-line: rgb(255 255 255 / 0.1);
+  --pink: #ff3fa4;
+  --sunset: #ffb547;
+  --ink: #f4f5f8;
+  --muted: #9aa1b2;
+  --cond: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Barlow", system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: var(--body);
+  background: #06070c;
+  color: var(--ink);
+}
+
+.brand {
+  font-family: var(--cond);
+  font-weight: 800;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 0.9;
+  background: linear-gradient(100deg, var(--sunset) 0%, var(--pink) 55%, #b45cff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 rgb(0 0 0 / 0.55));
+}
+
+.hud {
+  background: var(--hud);
+  border-radius: 2px;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.35);
+}
+
+.hud-head {
+  font-family: var(--cond);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--pink);
+}
+
+.cond {
+  font-family: var(--cond);
+}
+
+.row-hover:hover,
+.row-hover:focus-visible {
+  background: rgb(255 255 255 / 0.92);
+  color: #06070c;
+  outline: none;
+}
+
+.btn {
+  font-family: var(--cond);
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  padding: 7px 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition:
+    background-color 0.12s,
+    color 0.12s,
+    transform 0.12s;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: var(--pink);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #ff62b5;
+}
+
+.btn-ghost {
+  background: rgb(255 255 255 / 0.08);
+  color: var(--ink);
+}
+
+.btn-ghost:hover {
+  background: rgb(255 255 255 / 0.92);
+  color: #06070c;
+}
+
+.chk {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgb(255 255 255 / 0.7);
+  border-radius: 1px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.chk[data-state="on"] {
+  background: var(--pink);
+  border-color: var(--pink);
+}
+
+.chk[data-state="some"] {
+  border-color: var(--pink);
+}
+
+.chk[data-state="some"]::after {
+  content: "";
+  width: 8px;
+  height: 2px;
+  background: var(--pink);
+}
+
+.maplibregl-ctrl-attrib.maplibregl-compact {
+  background: rgb(6 7 12 / 0.8);
+  color: #c9cdd8;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: #e8ebf2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

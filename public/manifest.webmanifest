@@ -1,0 +1,14 @@
+{
+  "name": "Neon Radar",
+  "short_name": "Neon Radar",
+  "description": "Real streets from OpenStreetMap in an open-world game map style.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06070c",
+  "theme_color": "#06070c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
