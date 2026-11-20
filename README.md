@@ -50,7 +50,7 @@ scripts/check      # tsc, oxlint, docs and comment lint
 | Day or night map | Sun and moon button; the first visit picks by local time |
 | Hide blip types | Toggles in the legend |
 | 3D buildings | 3D button; right-drag rotates and tilts |
-| Fog of war | Cloud button; areas within about 500 m of each position the player reaches are cleared |
+| Fog of war | Cloud button, off by default; areas within about 500 m of each position the player reaches are cleared, and tracking continues while it is off |
 | Label language | LOC or EN button; EN uses `name:en`, then `name:latin` |
 
 ## Limits

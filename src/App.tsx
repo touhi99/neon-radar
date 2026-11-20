@@ -66,7 +66,7 @@ export default function App() {
   const [selected, setSelected] = useState<Place | null>(null);
   const [hover, setHover] = useState<Hover | null>(null);
   const [lang, setLang] = useState<LabelLang>(() => load<LabelLang>("lang") ?? "local");
-  const [fogOn, setFogOn] = useState<boolean>(() => load<boolean>("fog") ?? true);
+  const [fogOn, setFogOn] = useState<boolean>(() => load<boolean>("fog") ?? false);
   const [tilted, setTilted] = useState(false);
   const [card, setCard] = useState<Card | null>(null);
   const [legendOpen, setLegendOpen] = useState(false);
