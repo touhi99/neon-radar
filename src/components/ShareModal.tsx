@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Download, LoaderCircle, Share2, X } from "lucide-react";
 
 export type Card = { status: "loading" } | { status: "ready"; url: string; file: File } | { status: "error"; message: string };
@@ -8,6 +9,14 @@ interface Props {
 }
 
 export function ShareModal({ card, onClose }: Props) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onClose]);
+
   const canShare = card.status === "ready" && typeof navigator.canShare === "function" && navigator.canShare({ files: [card.file] });
 
   return (
