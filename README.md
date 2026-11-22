@@ -1,5 +1,7 @@
 # Neon Radar
 
+![Neon Radar banner](docs/banner.svg)
+
 Real streets from OpenStreetMap, drawn like the pause map of an open-world game.
 
 Live at https://neonradar.vercel.app
