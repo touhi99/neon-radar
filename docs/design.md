@@ -2,7 +2,7 @@
 
 ## Look
 
-The palette is measured from the IGN GTA 6 interactive map (ign.com/maps/gta-6/leonida, 2026-11-20): natural
+The palette is measured from the IGN GTA 6 interactive map (ign.com/maps/gta-6, 2026-11-20): natural
 land in teal green, built-up areas in blue grey, deep teal water with a lighter band along the shore, pale
 sand, and thin flat light roads without casings. Labels are sparse: uppercase city and district names,
 road names only from zoom 17. The night palette darkens the same hues. The first version used bright
