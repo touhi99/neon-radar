@@ -4,8 +4,6 @@
 
 Real streets from OpenStreetMap, drawn like the pause map of an open-world game.
 
-Live at https://neonradar.vercel.app
-
 ![Munich with a route and the legend](docs/screenshots/map.jpg)
 
 ![Munich old town in 3D](docs/screenshots/3d.jpg)
